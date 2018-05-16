@@ -67,3 +67,42 @@ E.g
 ```c
 int gPushStack(gStack *, void *);
 ```
+
+## Doc Comments
+
+Every header function should be preceded by a docstring. A docstring is a multiline comment which describes the functions.
+
+Optionally it can contain a small example.
+
+The format of doc string should be:
+
+```c
+/**
+ * Function: <function name>
+ * ----------------------
+ * < A brief explanation of API >
+ *
+ *  @param <param name>:    <param description>
+ *
+ *  @return:                <return value description>
+ *
+ */
+```
+
+E.g
+```c
+/**
+ * Function: gCreateList
+ * ----------------------
+ * Creates and initializes a List
+ *
+ *  @param itemSize:    The itemSize of data members that are to be stored.
+ *
+ *  @return:            A pointer to the List that was created.
+ *
+ *  Example
+ *  To create a list to store integers.
+ *      gList *list = gCreateList(sizeof(int));
+ */
+```
+ 
