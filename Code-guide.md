@@ -9,11 +9,11 @@ Anything not specified in the guide is left upon the judgment of author.
 ### APIs
 
 - All APIs should follow camel case and the first character should be `g`.
-- The last word of the API name should be the name of the container it manipulates.
+- The first word of the API name should be the name of the container it manipulates.
 
 E.g. 
 ```c
-void* gCreateStack()
+void* gStackCreate()
 ```
 
 ### Local variables
