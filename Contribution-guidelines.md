@@ -3,6 +3,8 @@
     An issue is always a starting point of any contribution. It will allow for a space to discuss implementation strategy while also telling everyone else about the work being done, this will help avoid duplication.
 
 - Mark the issue being contributed to as `currently working` (label).
+    
+    Optionally, assign the issue to yourself.
 
 - Do not modify `README.md`
 
