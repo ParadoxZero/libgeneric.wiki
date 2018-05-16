@@ -1,0 +1,69 @@
+> This guide may change.
+
+This page describes coding style specifications used in the project including the naming convention for APIs and general structure.
+
+Anything not specified in the guide is left upon the judgment of author.
+
+## Naming conventions
+
+### APIs
+
+- All APIs should follow camel case and the first character should be `g`.
+- The last word of the API name should be the name of the container it manipulates.
+
+E.g. 
+```c
+void* gCreateStack()
+```
+
+### Local variables
+
+All lower case. Avoid generic names like `i`, `j`, `ptr` etc. unless being used as an iterator.
+
+E.g.
+```c
+int array_length;
+```
+
+### Constants
+
+- All caps, words separated by an underscore (`_`).
+
+- If a global constant, suffix it with `g`.
+
+```C
+
+#define gGLOBAL_CONSTANT 10
+#define LOCAL_CONST
+
+const int gANOTHER_GLOBAL_CONST = 10;
+const int ANOTHER_LOCAL_CONST = 10;
+```
+
+## Code format
+
+### Braces
+
+The opening brace should come next to the block header.
+
+E.g.
+```c
+int function() {
+   // code
+}
+
+for (int i=0; i<5; ++i) {
+    // do stuff
+}
+```
+
+## API design
+
+The first parameter of any API should be a pointer to the container.
+
+API should return an integer which would represent the status of the operation as defined in `generic.h`
+
+E.g
+```c
+int gPushStack(gStack *, void *);
+```
