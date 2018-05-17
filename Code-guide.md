@@ -61,7 +61,7 @@ for (int i=0; i<5; ++i) {
 
 The first parameter of any API should be a pointer to the container.
 
-API should return an integer which would represent the status of the operation as defined in `generic.h`
+API should return an integer which would represent the status of the operation as defined in `generic.h` ( only if it is not retrieving any data, in that case `gErrorCode` must be set).
 
 E.g
 ```c
