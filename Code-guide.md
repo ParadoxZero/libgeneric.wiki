@@ -29,7 +29,7 @@ int array_length;
 
 - All caps, words separated by an underscore (`_`).
 
-- If a global constant, suffix it with `g`.
+- If a global constant, prefix it with `g`.
 
 ```C
 
