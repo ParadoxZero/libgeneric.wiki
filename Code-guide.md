@@ -4,6 +4,10 @@ This page describes coding style specifications used in the project including th
 
 Anything not specified in the guide is left upon the judgment of author.
 
+### Spaces instead of tabs
+
+Intend code by using 4 spaces instead of tabs.
+
 ## Naming conventions
 
 ### APIs
